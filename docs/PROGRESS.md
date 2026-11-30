@@ -17,3 +17,23 @@
 Phase 1 remains in progress. Next: the demonstration dashboard and its
 backend connection. Meal persistence, authorization, and AI integration
 remain later milestones. No cloud requests or deployments were made.
+
+## November 30, 2026: portion calculation teaching milestone
+
+- User requested the deterministic tool after discussing photo-based AI
+  estimates. Added `POST /nutrition/calculate` with separate model, API, and
+  service modules; future agent tools can call the service directly.
+- Scales nutrients and supplied calorie bounds from a reference serving.
+  Unknown nutrients remain null. Rejects invalid, negative, nonfinite, and
+  overflowing values, unknown fields, and inconsistent calorie ranges.
+- Six automated tests passed, covering HTTP validation, arithmetic,
+  preservation of reference values, repeatability, and missing values.
+- Live Uvicorn/PowerShell check passed: 400 calories and 30 g protein at
+  multiplier 0.5 returned 200 calories and 15 g protein, with bounds scaled
+  from 320–480 to 160–240. Confirmed the POST route in OpenAPI; stopped
+  the check server afterward. `git diff --check` passed.
+- Added a development dependency manifest, API contract, PowerShell example,
+  and second lesson. The installed TestClient's httpx adapter emits a
+  deprecation warning; migration remains pending.
+- No AI research, unit conversion, record access, authentication, or saving
+  was added. Phase 1 remains incomplete; the dashboard is still next.

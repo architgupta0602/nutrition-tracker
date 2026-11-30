@@ -1,0 +1,4 @@
+-r requirements.txt
+# Used by FastAPI's TestClient. The installed Starlette currently warns
+# that this adapter is deprecated; tests pass, and migration is pending.
+httpx==0.29.0

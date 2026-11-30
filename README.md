@@ -3,7 +3,7 @@
 A mobile-first nutrition tracker being built in small teaching milestones.
 Requirements: [project brief](docs/PROJECT_BRIEF.md).
 
-## Current milestone: first local API
+## Current milestone: local API and portion calculations
 
 Python 3.12 is present in the existing `.venv`. From the repository root in
 Windows PowerShell:
@@ -28,16 +28,18 @@ an iPhone cannot access it using its own localhost address.
 
 ## Working and planned functionality
 
-- Implemented: local FastAPI health endpoint and generated OpenAPI documentation.
+- Implemented: local FastAPI health endpoint, validated stateless portion
+  calculation endpoint, and generated OpenAPI documentation.
 - Existing prototype: Gemini image script, not verified in this milestone.
   Its hardcoded project differs from the authorized `archit-sandbox` project;
   reconcile configuration before running it. The older Gemini setup guide
   predates the currently installed Python environment.
-- Planned: demo dashboard, meal APIs, deterministic nutrition calculations,
+- Planned: demo dashboard, meal APIs, nutrition totals and unit conversions,
   persistence, authentication, validated AI integration, and cloud deployment.
 
 The health endpoint checks only whether the API process can respond. It does
 not verify Gemini, a database, authentication, or production readiness.
 
-See [the first API lesson](docs/LESSON_01_API.md) and
+See [the first API lesson](docs/LESSON_01_API.md),
+[the calculation lesson and PowerShell example](docs/LESSON_02_CALCULATIONS.md), and
 [development progress](docs/PROGRESS.md).
