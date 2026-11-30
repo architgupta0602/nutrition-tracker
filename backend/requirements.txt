@@ -1,0 +1,5 @@
+# Direct dependencies, pinned to versions verified in the local environment.
+# This is not a complete transitive dependency lockfile.
+fastapi==0.165.0
+pydantic==2.14.4
+uvicorn==0.54.0
